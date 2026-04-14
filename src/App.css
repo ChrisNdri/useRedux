@@ -1,0 +1,153 @@
+.App {
+	min-height: 100vh;
+	padding: 2.5rem 1.1rem;
+}
+
+.App-header {
+	position: relative;
+	width: min(920px, 100%);
+	margin: 0 auto;
+	padding: 2rem 1.1rem;
+	border-radius: 24px;
+	border: 1px solid #dbe3f0;
+	background: rgba(255, 255, 255, 0.8);
+	backdrop-filter: blur(6px);
+	box-shadow: 0 14px 40px rgba(15, 23, 42, 0.12);
+}
+
+.App-header h1 {
+	margin: 0 0 1.6rem;
+	text-align: center;
+	font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+	letter-spacing: 0.02em;
+}
+
+.App-header h2 {
+	margin: 0 0 0.8rem;
+	font-size: 1.1rem;
+	color: #263242;
+}
+
+.App-header > div {
+	margin-bottom: 1.2rem;
+	padding: 1rem;
+	border-radius: 14px;
+	background: #ffffff;
+	border: 1px solid #ebf0f8;
+}
+
+.App-header form {
+	display: grid;
+	gap: 0.7rem;
+	grid-template-columns: 1fr auto;
+}
+
+.App-header input {
+	width: 100%;
+	min-height: 44px;
+	padding: 0.7rem 0.8rem;
+	border: 1px solid #c6d0de;
+	border-radius: 10px;
+	font: inherit;
+}
+
+.App-header input:focus {
+	outline: 2px solid #82cfff;
+	outline-offset: 2px;
+}
+
+.App-header button {
+	min-height: 42px;
+	padding: 0.55rem 0.85rem;
+	border: none;
+	border-radius: 10px;
+	background: linear-gradient(130deg, #0f766e, #14b8a6);
+	color: #ffffff;
+	font: inherit;
+	font-weight: 600;
+	cursor: pointer;
+	transition: transform 140ms ease, filter 140ms ease;
+}
+
+.App-header button:hover {
+	transform: translateY(-1px);
+	filter: brightness(1.05);
+}
+
+.App-header button:active {
+	transform: translateY(0);
+}
+
+.App-header > div:nth-of-type(2) {
+	display: flex;
+	gap: 0.6rem;
+	flex-wrap: wrap;
+}
+
+.App-header > div:nth-of-type(2) button {
+	background: linear-gradient(125deg, #334155, #1f2937);
+}
+
+.App-header ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: grid;
+	gap: 0.8rem;
+}
+
+.App-header li {
+	display: grid;
+	gap: 0.65rem;
+	align-items: center;
+	padding: 0.8rem;
+	border-radius: 12px;
+	background: #f8fbff;
+	border: 1px solid #d8e5f6;
+	grid-template-columns: minmax(180px, 1fr) repeat(3, auto);
+}
+
+.App-header li span {
+	font-weight: 500;
+	color: #233043;
+	word-break: break-word;
+}
+
+.App-header li input {
+	min-width: 0;
+}
+
+.App-header li button:nth-of-type(1) {
+	background: linear-gradient(130deg, #1d4ed8, #2563eb);
+}
+
+.App-header li button:nth-of-type(2) {
+	background: linear-gradient(130deg, #9333ea, #7c3aed);
+}
+
+.App-header li button:nth-of-type(3) {
+	background: linear-gradient(130deg, #dc2626, #ef4444);
+}
+
+@media (max-width: 760px) {
+	.App {
+		padding: 1rem 0.6rem;
+	}
+
+	.App-header {
+		padding: 1.1rem 0.7rem;
+		border-radius: 16px;
+	}
+
+	.App-header form {
+		grid-template-columns: 1fr;
+	}
+
+	.App-header li {
+		grid-template-columns: 1fr;
+	}
+
+	.App-header li button {
+		width: 100%;
+	}
+}
